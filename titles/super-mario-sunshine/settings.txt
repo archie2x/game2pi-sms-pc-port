@@ -1,0 +1,9 @@
+renderer = vulkan
+resolution = 2
+frame_rate = 60
+fullscreen = on
+widescreen = 16:9
+widescreen_hud = edges
+vsync = on
+texture_packs = on
+soft_trigger = 50
